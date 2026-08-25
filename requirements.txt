@@ -1,0 +1,11 @@
+numpy
+pandas
+# Pinned: Artifacts/Model.pkl and Artifacts/Preprocessor.pkl were pickled
+# with this exact version. Newer scikit-learn releases changed internal
+# estimator attributes (e.g. SimpleImputer), breaking unpickling across
+# versions, so this pin is required for the shipped artifacts to load.
+scikit-learn==1.7.2
+flask
+gunicorn
+catboost
+-e .

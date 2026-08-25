@@ -1,0 +1,19 @@
+.git/
+.github/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ipynb_checkpoints/
+Notebook_Experiments/
+logs/
+catboost_info/
+.DS_Store
+._*
+
+# Regenerable pipeline datasets - not needed for serving predictions.
+# Model.pkl and Preprocessor.pkl (also under Artifacts/) are intentionally
+# NOT excluded: the Flask app loads them directly for inference.
+Artifacts/*.csv
